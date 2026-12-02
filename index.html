@@ -1,7 +1,152 @@
+ 
 <!DOCTYPE html>
-<html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #101827;
+    color: white;
+    line-height: 1.7;
+}
+
+header {
+    background: #18243a;
+    padding: 20px;
+    text-align: center;
+}
+
+header h2 {
+    color: #62d5fa;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+.hero {
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.hero h1 {
+    font-size: 34px;
+    color: #62d5fa;
+}
+
+.hero p {
+    margin: 15px 0;
+}
+
+section {
+    padding: 30px 22px;
+    max-width: 800px;
+    margin: auto;
+}
+
+h2 {
+    color: #62d5fa;
+    margin-bottom: 15px;
+}
+
+.card {
+    background: #1c2b42;
+    padding: 18px;
+    margin: 15px 0;
+    border-radius: 12px;
+}
+
+.skills {
+    color: #a9e8ff;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #18243a;
+    margin-top: 30px;
+}
+
+a {
+    color: #62d5fa;
+}
+</style>
+</head>
+
 <body>
-<h1>Hello World!</h1>
-<p>My first website is live.</p>
+
+<header>
+    <h2>My Portfolio</h2>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<div class="hero">
+    <h1>Hello, I'm Vytla Tejitha!</h1>
+    <p>CSE Student | Aspiring Java Developer</p>
+    <p>Welcome to my personal portfolio website.</p>
+</div>
+
+<section id="about">
+    <h2>About Me</h2>
+    <div class="card">
+        I am a Computer Science Engineering student
+        passionate about software development,
+        programming and building useful applications.
+        I enjoy learning new technologies and
+        improving my problem-solving skills.
+    </div>
+</section>
+
+<section id="skills">
+    <h2>Technical Skills</h2>
+    <div class="card skills">
+        Java | C | C++ | Python | HTML | CSS
+        <br>
+        SQL | PL/SQL | Backend Development
+    </div>
+</section>
+
+<section id="projects">
+    <h2>My Projects</h2>
+    <div class="card">
+        <h3>Manufacturing MRP</h3>
+        <p>A manufacturing resource planning project.</p>
+    </div>
+    <div class="card">
+        <h3>Hotel Reservation System</h3>
+        <p>A project focused on hotel booking and reservation management.</p>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+    <div class="card">
+        <p>Email: vytlapoornatejitha@gmail.com</p>
+        <p>GitHub: <a href="https://github.com/vytlapoornatejitha-bot">Visit my GitHub</a></p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 My Portfolio | Built with HTML and CSS</p>
+</footer>
+
 </body>
 </html>
+

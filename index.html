@@ -1,118 +1,218 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Portfolio</title>
-    <style>
-        html {
-            scroll-behavior: smooth;
-        }
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Basic Website</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #2563eb;
+      --accent-hover: #1d4ed8;
+      --border: #e2e8f0;
+    }
 
-        /* Reset and base styles */
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: Arial, Helvetica, sans-serif;
-        }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
 
-        body {
-            background-color: #f4f4f4;
-            color: #333;
-            line-height: 1.6;
-        }
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
 
-        header {
-            background: #333;
-            color: #fff;
-            padding: 1rem;
-            text-align: center;
-        }
+    /* Navigation */
+    header {
+      background-color: var(--surface);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
 
-        nav ul {
-            list-style: none;
-            display: flex;
-            justify-content: center;
-            gap: 1.25rem;
-            margin-top: 0.5rem;
-        }
+    .nav-container {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 1rem 1.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
 
-        nav a {
-            color: #fff;
-            text-decoration: none;
-            font-weight: bold;
-        }
+    .brand {
+      font-weight: 700;
+      font-size: 1.25rem;
+      text-decoration: none;
+      color: var(--text);
+    }
 
-        nav a:hover {
-            text-decoration: underline;
-        }
+    nav a {
+      margin-left: 1.5rem;
+      text-decoration: none;
+      color: var(--muted);
+      font-weight: 500;
+    }
 
-        main {
-            max-width: 900px;
-            margin: 2rem auto;
-            padding: 1.5rem;
-            background: #fff;
-            border-radius: 8px;
-            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
-        }
+    nav a:hover {
+      color: var(--accent);
+    }
 
-        section + section {
-            margin-top: 2rem;
-        }
+    /* Hero */
+    .hero {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 4.5rem 1.5rem;
+      text-align: center;
+    }
 
-        .project-card {
-            margin-top: 0.75rem;
-            padding: 1rem;
-            border: 1px solid #e0e0e0;
-            border-radius: 6px;
-            background: #fafafa;
-        }
+    .hero h1 {
+      font-size: 2.5rem;
+      line-height: 1.2;
+      margin-bottom: 1rem;
+    }
 
-        footer {
-            text-align: center;
-            padding: 1rem;
-            background: #333;
-            color: #fff;
-            margin-top: 2rem;
-        }
-    </style>
+    .hero p {
+      max-width: 600px;
+      margin: 0 auto 2rem;
+      color: var(--muted);
+      font-size: 1.1rem;
+    }
+
+    .btn {
+      display: inline-block;
+      background-color: var(--accent);
+      color: #ffffff;
+      padding: 0.75rem 1.5rem;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .btn:hover {
+      background-color: var(--accent-hover);
+    }
+
+    /* Sections */
+    section.content {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 2rem 1.5rem 4rem;
+    }
+
+    section.content h2 {
+      font-size: 1.75rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.5rem;
+    }
+
+    .card h3 {
+      margin-bottom: 0.5rem;
+      font-size: 1.15rem;
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    /* Contact */
+    .contact-box {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 2rem;
+      color: var(--muted);
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      background-color: var(--surface);
+      text-align: center;
+      padding: 1.5rem;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
 </head>
 <body>
-    <header>
-        <h1>My Portfolio</h1>
-        <nav aria-label="Primary navigation">
-            <ul>
-                <li><a href="#about">About</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
+  <header>
+    <div class="nav-container">
+      <a href="#" class="brand">BrandName</a>
+      <nav>
+        <a href="#features">Features</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
 
-    <main>
-        <section id="about">
-            <h2>About Me</h2>
-            <p>Hello! I’m a web developer passionate about creating clean, accessible, and functional websites.</p>
-        </section>
+  <main>
+    <section class="hero">
+      <h1>Build clean web pages with HTML and CSS</h1>
+      <p>
+        This starter layout uses semantic HTML landmarks, responsive CSS Grid cards,
+        and zero external dependencies so you can customize it right away.
+      </p>
+      <a href="#contact" class="btn">Get in Touch</a>
+    </section>
 
-        <section id="projects">
-            <h2>Projects</h2>
-            <p>Here are some of my recent works:</p>
-            <article class="project-card">
-                <h3>Sample Project</h3>
-                <p>Brief description of what you built and the tools you used.</p>
-            </article>
-        </section>
+    <section id="features" class="content">
+      <h2>What is Included</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Semantic Structure</h3>
+          <p>Uses <code>&lt;header&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;section&gt;</code>, and <code>&lt;footer&gt;</code> for clarity and accessibility.</p>
+        </article>
+        <article class="card">
+          <h3>Responsive Layout</h3>
+          <p>Adapts automatically to mobile, tablet, and desktop screens using CSS Grid and relative units.</p>
+        </article>
+        <article class="card">
+          <h3>Easy Theme Variables</h3>
+          <p>Change colors in one place by editing the CSS custom properties inside <code>:root</code>.</p>
+        </article>
+      </div>
+    </section>
 
-        <section id="contact">
-            <h2>Contact</h2>
-            <p>Email: <a href="mailto:you@example.com">you@example.com</a></p>
-        </section>
-    </main>
+    <section id="about" class="content">
+      <h2>About This Template</h2>
+      <p style="color: var(--muted); max-width: 720px;">
+        Start here when prototyping an idea, personal portfolio, or landing page. Once your layout
+        looks right, you can split the CSS into a separate <code>styles.css</code> file and add
+        JavaScript for interactivity.
+      </p>
+    </section>
 
-    <footer>
-        <p>&copy; 2026 My Portfolio &middot; Updated December 2026</p>
-    </footer>
+    <section id="contact" class="content">
+      <h2>Contact</h2>
+      <div class="contact-box">
+        <p>Email: <a href="mailto:hello@example.com" style="color: var(--accent);">hello@example.com</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 BrandName. All rights reserved.</p>
+  </footer>
 </body>
 </html>
